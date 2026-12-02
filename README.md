@@ -2,6 +2,8 @@
 
 Part search in the VAB/SPH of Kerbal Space Program 1.12 by part **titles** only, in English and Russian at once.
 
+Forum thread: https://forum.kerbalspaceprogram.com/topic/232266-112x-part-title-search-011-vabsph-part-search-by-part-titles-only-in-english-and-russian-at-once/
+
 ## What it does
 
 The stock search matches the query against part tags: its automatic tags hold the words of the title in the game
