@@ -41,7 +41,7 @@ the stock tags). If patching fails, the stock search stays and `KSP.log` says wh
 
 ## Installation
 
-- **CKAN:** search for "Part Title Search" (once it is indexed).
+- **CKAN:** search for "Part Title Search".
 - **By hand:** download the zip from [Releases](https://github.com/genyk1p/PartTitleSearch/releases) and copy
   `GameData/PartTitleSearch` into the game's `GameData` folder. Install Harmony 2 as well if you do not have it yet.
 
