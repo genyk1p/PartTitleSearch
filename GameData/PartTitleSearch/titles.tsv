@@ -8,11 +8,11 @@ AluminiumLiquidMetalEngine	Aluminium Liquid Metal Injection Engine	Двигат�
 AluminiumMonopropellantEngine	Aluminium Monopropellant Engine	Однокомпонентный двигатель на алюминии
 AluminiumPneumaticEngine	Aluminium Pneumatic Fuel Feed Engine	Двигатель на алюминии с пневматической подачей топлива
 AntimatterBeamCore	Beam Core Antimatter Engine	Антиматериальный двигатель с пучковым ядром
-AntimatterCollector	Antimatter Collector	Хранилище антивещества
+AntimatterCollector	Antimatter Collector	Сборщик антиматерии
 AntimatterTank125	Antiproton Bose Einstein Condensate (AP-BEC-3)	Конденсат Бозе — Эйнштейна антипротонов (AP-BEC-3)
 AntimatterTank250	Antiproton Bose Einstein Condensate (AP-BEC-1)	Конденсат Бозе — Эйнштейна антипротонов (AP-BEC-1)
-ArcjetInlineRcs	Inline Arcjet RCS	Нелинейный ЭДД РСУ
-ArcjetInlineRcsPass	Inline Arcjet RCS (passable)	Нелинейный ЭДД РСУ (проходимый)
+ArcjetInlineRcs	Inline Arcjet RCS	Встроенный ЭДД РСУ
+ArcjetInlineRcsPass	Inline Arcjet RCS (passable)	Встроенный ЭДД РСУ (проходимый)
 B10.APASv2	C-100 Androgynous Docking Mechanism	Андрогинный стыковочный механизм C-100
 BDB.FASAUmbilicalTower	FASA Umbilical Tower	Кабель-мачта FASA
 BDB.FASAlaunchClamp125	FASA 1.25m Redstone Launch Clamp	Стартовое крепление FASA Redstone 1,25 м
@@ -146,6 +146,7 @@ HeatShield2	Heat Shield (2.5m)	Тепловой щит (2,5 м)
 HeatShield3	Heat Shield (3.75m)	Тепловой щит (3,75 м)
 HighGainAntenna	Communotron HG-55	Коммунотрон HG-55
 HighGainAntenna5.v2	HG-5 High Gain Antenna	Ретрантенна HG-5
+Homestead.Academy	Academy	Академия
 Homestead.AgricultureModule375	Agriculture Module	Сельскохозяйственный модуль
 Homestead.BrigadeModule	Construction Crew Module	Модуль стройбригады
 Homestead.Cargo.Kontainer.1000	Cargo Kontainer (10m)	Грузовой контейнер маршрута (10 м)
@@ -164,12 +165,17 @@ Homestead.ConcreteBunker.250	Concrete Bunker (2.5m)	Бункер бетона (2
 Homestead.ConcreteBunker.375	Concrete Bunker (3.75m)	Бункер бетона (3,75 м)
 Homestead.Connector	Route Connector	Коннектор маршрута
 Homestead.Crane	Gantry Crane	Портальный кран
+Homestead.CraneCab	Crane Operator's Cab	Кабина крановщика
+Homestead.Department	Industrial Department	Промышленный отдел
 Homestead.Depot	Depot	Депо
 Homestead.Distributor	Cable Distributor	Кабельный раздатчик
+Homestead.DroneBrigadeModule	Robotic Construction Module	Роботизированный строительный модуль
 Homestead.ExtractorModule375	Extractor Module	Модуль-экстрактор
 Homestead.FabricatorModule375	Fabricator Module	Модуль-фабрикатор
+Homestead.FreightYard	Freight Yard	Грузовой двор
 Homestead.FuelHopper250	Fuel Hopper (2.5m)	Хоппер топлива (2,5 м)
 Homestead.FuelHopper375	Fuel Hopper (3.75m)	Хоппер топлива (3,75 м)
+Homestead.FuelPort	Fuel Port	Заправочный порт
 Homestead.Habitation375	Habitation Module	Жилой модуль
 Homestead.Harvester.125	MHU-100 Bulk Harvester	Промышленный бур MHU-100
 Homestead.Harvester.375	MHU-500 Bulk Harvester	Промышленный бур MHU-500
@@ -186,11 +192,14 @@ Homestead.ModuleFrame.375	Module Cargo Frame (3.75m)	Грузовая рама �
 Homestead.ModuleFrame.625	Module Cargo Frame (6.25m)	Грузовая рама модулей (6,25 м)
 Homestead.PadKit	Landing Pad Kit	Комплект посадочной площадки
 Homestead.PassengerTerminal	Passenger Terminal	Пассажирский терминал
+Homestead.PowerLineKit	Power Line Kit	Комплект ЛЭП
 Homestead.PowerModule375	Power Module	Энергомодуль
+Homestead.Recreation375	Recreation Module	Досуговый модуль
 Homestead.RefineryModule375	Refinery Module	Перерабатывающий модуль
 Homestead.Repository375	Waste Repository	Могильник
 Homestead.Reprocessing375	Spent Fuel Reprocessing	Переработка ОЯТ
 Homestead.ScienceModule375	Science Module	Научный модуль
+Homestead.Shipyard	Shipyard Module	Модуль верфи
 Homestead.Transporter	Transport Computer	Транспортный компьютер
 Homestead.WasteProcessor375	Waste Recycler Module	Модуль переработки отходов
 IFSHexcanSolid	Cylindrical Droptank (Solid)	Цилиндрический СБ (Твёрдые)
@@ -261,7 +270,7 @@ KspiLANTR	LANTR	Твердотельный ядерный двигатель
 KspiLightbulb3	"Nuclear Lightbulb" Closed Cycle Gas Core Engine	ГТДЗЦ "Ядерная Лампочка"
 KspiMIFEngine	Magneto Inertial Fusion Engine	МИТЯД
 KspiMagneticNozzle	Plasma Nozzle	Плазменное сопло
-KspiMicrowaveArray	Phased Array Transceiver (Top)	ФТА (Лучшая)
+KspiMicrowaveArray	Phased Array Transceiver (Top)	ФТА (Верхняя)
 KspiMiniMagOrion	Mini-Mag Orion	Мини-Маг Орион
 KspiMountedArcjet90	Mounted Arcjet RCS 90	Монтируемый ЭДД РСУ 90°
 KspiNASAaeroShield	Deployable Graphene Heatshield	Раскрывающийся графеновый теплозащитный экран
@@ -1298,7 +1307,7 @@ fairingSize3	AE-FF3 Airstream Protective Shell (3.75m)	Защитный обте
 fairingSize4	AE-FF5 Airstream Protective Shell (5m) //Needs autoloc with new size	Защитный обтекатель AE-FF5 (5 м)
 fireworksLauncherBig	Starshot-32	Звездомёт-32
 fireworksLauncherSmall	Starshot-8	Звездомёт-8
-fixedanticoll	Fixed Antimatter Collector	Исправленный сборщик антиматерии
+fixedanticoll	Fixed Antimatter Collector	Неподвижный сборщик антиматерии
 flagPartFlat	RFP-F Flag Flat	Гладкий флаг RFP-F
 flagPartSize0	RFP-0 Flag (.625m)	Флаг RFP-0 (0,625 м)
 flagPartSize1	RFP-1 Flag (1.25m)	Флаг RFP-1 (1,25 м)
@@ -1380,7 +1389,7 @@ kspiIHRMOR7HRMhalf	Aluminium Hybrid Rocket Engine 3/4	Алюминиевый г�
 kspiIXSCommandModule	IXS Command Module	Командный модуль IXS
 kspiMhEngine2	Metallic Hydrogen Rocket "GX-220"	Двигатель на металлическом водороде «GX-220»
 kspiSage	KSPIE "S.A.G.E."	Двигатель KSPIE «S.A.G.E.»
-kspiServiceModulSM500	Inline Arcjet RCS Fuel Tank SM-500	Топливный бак SM-500 с Нелинейным ЭДД РСУ
+kspiServiceModulSM500	Inline Arcjet RCS Fuel Tank SM-500	Топливный бак SM-500 со встроенным ЭДД РСУ
 kspiSphericalTank111	Inline Spherical Fuel Tank X111	Встроенный сферический бак X111
 kspiSphericalTank140	Inline Spherical Fuel Tank X140	Встроенный сферический бак X140
 kspiSphericalTank55	Inline Spherical Fuel Tank X55	Встроенный сферический бак X55
@@ -1389,6 +1398,8 @@ kspiSphericalTank88	Inline Spherical Fuel Tank X88	Встроенный сфер
 kspiStructuralDisk	Structural Disk	Строительный Диск
 kspiSurge	KSPI-E WarpJet "S.U.R.G.E."	Двигатель KSPI-E WarpJet «S.U.R.G.E.»
 kspiWarpCoreUnit2	Antimatter Catalyzed Fusion Reactor	Термоядерный реактор с антиматериальным катализом
+kspieBatteryDisc	Disc Battery, Choice of Cells	Цилиндрический аккумулятор с выбором начинки
+kspieBatteryRadial	Radial Battery, Choice of Cells	Накладной аккумулятор с выбором начинки
 kspieCrewModule	IXS Crew Habitat	Жилой модуль экипажа IXS
 kspieFairing	Graphene Fairing	Графеновый обтекатель
 kspieHeatshield	Heatshield Radiator	Радиатор теплового экрана

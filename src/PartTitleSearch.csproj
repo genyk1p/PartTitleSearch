@@ -5,7 +5,7 @@
     <LangVersion>8.0</LangVersion>
     <AssemblyName>PartTitleSearch</AssemblyName>
     <RootNamespace>PartTitleSearch</RootNamespace>
-    <Version>0.1.1</Version>
+    <Version>0.1.2</Version>
     <Product>PartTitleSearch</Product>
     <Description>VAB/SPH part search by part titles in English and Russian.</Description>
     <Copyright>MIT License</Copyright>

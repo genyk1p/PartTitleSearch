@@ -19,12 +19,13 @@ namespace PartTitleSearch
     /// of the part, case-insensitive, ё = е. The titles are the part's English and Russian names from the parts
     /// registry (titles.tsv next to this folder, written by tools/parts_registry/registry.py from parts.jsonl)
     /// plus the title the game shows now. Descriptions, tags and manufacturer do not count. The table holds the
-    /// parts the registry counts visible in the VAB, category none included; a part missing from it is searched by
-    /// its shown title, and with category none stays out, as in stock (kerbals, flag).
+    /// parts the registry counts visible in the VAB, category none included, and all parts of the released table, also
+    /// those hidden in the author's build; a part missing from it is searched by its shown title, and with category none
+    /// stays out, as in stock (kerbals, flag).
     ///
     /// The query terms come already split by the stock code (SearchTagSplit: lower case, split on space | ; , -).
-    /// The registry repeats this match in Python (registry.py: search_terms, search_match; search_table writes only
-    /// visible parts; `show` uses
+    /// The registry repeats this match in Python (registry.py: search_terms, search_match; the gate of Matches is not
+    /// repeated there; `show` uses
     /// it) and its check 6 reads the "patched ... N parts" line below from KSP.log: change them together.
     /// </summary>
     [KSPAddon(KSPAddon.Startup.MainMenu, true)]
@@ -99,6 +100,9 @@ namespace PartTitleSearch
             return result;
         }
 
+        /// <summary>The node KSP mods name for a part that must not be offered (TechRequired = Unresearchable).</summary>
+        private const string HiddenTech = "Unresearchable";
+
         /// <summary>Lower case and ё as е, the same for titles and query terms.</summary>
         private static string Normalize(string s) => s.ToLowerInvariant().Replace('ё', 'е');
 
@@ -125,11 +129,13 @@ namespace PartTitleSearch
         {
             if (part == null)
                 return false;
-            // The table lists the parts the registry counts visible, category none included (USI mods put WOLF and
-            // Konstruction parts in their own tabs with category none). A part it does not know (new since the last
-            // registry update) gets the stock gate: category none stays out (kerbals, flag, parts hidden that way).
+            // A part of the table is searched with category none too: USI mods put WOLF and Konstruction parts in their own
+            // tabs that way. A part the table does not know (new since the last registry update) gets the stock gate: category
+            // none stays out (kerbals, flag, parts hidden that way). A part a mod has hidden for good (no category and a tech
+            // node nobody can research) stays out, known or not: the table also keeps the parts that are hidden in the
+            // author's build and shown in others.
             bool known = table.TryGetValue(part.name, out string[] titles);
-            if (!known && part.category == PartCategories.none)
+            if (part.category == PartCategories.none && (!known || part.TechRequired == HiddenTech))
                 return false;
             if (terms == null || terms.Length == 0)
                 return true;

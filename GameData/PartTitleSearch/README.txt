@@ -1,4 +1,4 @@
-Part Title Search 0.1.1
+Part Title Search 0.1.2
 
 Part search in the VAB/SPH by part titles only, in English and Russian at once:
 - every word of the query must be a piece of one title of the part (case-insensitive, ё = е);

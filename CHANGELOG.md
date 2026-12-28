@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 — 2026-12-28
+
+- `titles.tsv`: the corrected Russian titles of six KSP Interstellar parts, eleven new parts. A row once released stays in the table, also when the author's build no longer has the part.
+- A part without a category whose tech node is `Unresearchable` stays out of the search even when the table has it.
+
 ## 0.1.1 — 2026-12-02
 
 First public release.
